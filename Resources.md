@@ -1,5 +1,3 @@
-#### RESOURCES
-
 ## A place to drop links to libraries, APIs, blog posts and other references for the bot
 
 # Natural Language Processing
